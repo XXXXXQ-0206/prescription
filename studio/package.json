@@ -55,13 +55,13 @@
     "vite": "^8.3.4"
   },
   "overrides": {
-    "electron-builder": {
-      "@electron/asar": "^4.3.4",
-      "@electron/universal": "^3.0.6",
-      "minimatch@>=7 <11": "^11.0.10",
-      "rimraf": "^6.1.2",
-      "tar": "^8.0.2"
-    }
+    "@electron/asar": "^4.3.4",
+    "@electron/universal": "^3.0.6",
+    "minimatch@>=7 <11": "^11.0.10",
+    "temp": {
+      "rimraf": "^6.1.2"
+    },
+    "tar": "^8.0.2"
   },
   "build": {
     "appId": "com.prescription.desktop",
