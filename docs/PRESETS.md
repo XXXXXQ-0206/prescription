@@ -426,8 +426,8 @@ check does require every tip block to be non-empty.
 ## 10. Self-checks
 
 Every command runs **from the `studio/` directory inside the repository root** (the root is the level
-that contains [README.md](../README.md)). Install dependencies once with `npm install` (Node 20 or
-newer; development uses Node 22).
+that contains [README.md](../README.md)). Use Node.js 22.12 or newer and install dependencies once
+with `npm ci`.
 
 ### 10.1 Build artefacts you must generate first
 

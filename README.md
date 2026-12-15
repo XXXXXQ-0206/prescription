@@ -142,7 +142,7 @@ Everything published in this repository is **fictional demonstration data**:
 | Requirement | Notes |
 | ----------- | ----- |
 | **Windows 10/11 (x64)** | The layouts depend on fonts that ship with Windows: **SimSun (宋体)**, Arial, Courier New. |
-| **Node.js ≥ 20** | Node 22 is used for development. |
+| **Node.js ≥ 22.12** | Node 22 is used for development and desktop packaging. |
 | **Typst 0.15.x** | Not vendored in this repository (see below). |
 
 ### 1. Clone
