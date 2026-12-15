@@ -69,7 +69,7 @@ This project deals with medical documents, so a few rules are non-negotiable:
 
 ## Development setup
 
-Requirements: Windows 10/11 x64, Node.js ≥ 20, and a Typst 0.15.x CLI placed at `studio/resources/typst.exe`
+Requirements: Windows 10/11 x64, Node.js ≥ 22.12, and a Typst 0.15.x CLI placed at `studio/resources/typst.exe`
 (see the README — the binary is not distributed with the repository).
 
 ```bash

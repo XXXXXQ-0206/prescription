@@ -77,8 +77,8 @@ Dependabot reports [GHSA-hp3w-g68c-fv3c](https://github.com/advisories/GHSA-hp3w
   never reachable at application runtime.
 - **Why it is not fixed yet** — the advisory has no fixed release. The only way to drop the package is to force
   `@electron/get` to a major version its parent does not support (`app-builder-lib@26` requires `^3.0.0`):
-  `@electron/get@4+` is ESM-only and needs Node ≥ 22.12, while this project supports Node 20 for building, so
-  the override would trade a dormant dev-only advisory for a real build breakage for those users.
+  `@electron/get@4+` is ESM-only. The build now requires Node ≥ 22.12, but the builder still declares
+  the v3 API. An override here would need a separate compatibility check.
 - **Compensating controls** — `node_modules` is never packaged; release binaries are built from a reviewed
   commit and published with SHA-256 checksums; no runtime code parses attacker-controlled format strings.
 - **Next review** — when `electron-builder` moves to `@electron/get@4+`, revisit and drop the alert; otherwise
